@@ -14,4 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![Its me](https://utils.koyeb.app/github/api/github-stats?username=kishan-agarwal-28&timezone=IST)
+![Its me on Github](https://utils.koyeb.app/github/api/github-stats?username=kishan-agarwal-28&timezone=IST)
+![Its me on npm](https://utils.koyeb.app/github/api/github-stats?username=kishan-agarwal-28)
